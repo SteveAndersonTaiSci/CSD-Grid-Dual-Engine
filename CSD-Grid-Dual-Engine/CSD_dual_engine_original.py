@@ -1,3 +1,4 @@
+# TaiScience Dynamic CSD Engine Activation
 #!/usr/bin/env python3
 """
 CSD-EWS: Critical Slowing Down Early Warning System
